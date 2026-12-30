@@ -1,0 +1,27 @@
+[
+  {
+    "id": "T-1001",
+    "subject": "Invoice charge looks wrong",
+    "body": "The invoice billing charge for last month is double. Please check the invoice."
+  },
+  {
+    "id": "T-1002",
+    "subject": "Container stuck at customs",
+    "body": "Urgent: shipment container blocked at customs, delivery is down."
+  },
+  {
+    "id": "T-1003",
+    "subject": "Cannot login",
+    "body": "Password reset did not help, login still fails on VPN."
+  },
+  {
+    "id": "T-1004",
+    "subject": "Thanks!",
+    "body": "Thanks, resolved. Thank you for the quick help."
+  },
+  {
+    "id": "T-1005",
+    "subject": "Question",
+    "body": "Can someone call me back about the thing we discussed?"
+  }
+]
